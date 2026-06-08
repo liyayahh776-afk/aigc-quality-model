@@ -23,6 +23,7 @@ import warnings
 from datetime import datetime
 
 warnings.filterwarnings("ignore")
+print("程序开始运行")
 
 # 将当前目录加入路径，支持包内导入
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
