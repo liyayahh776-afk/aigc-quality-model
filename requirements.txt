@@ -1,0 +1,11 @@
+torch>=2.0
+torchvision>=0.15
+opencv-python>=4.8
+scikit-image>=0.21
+scipy>=1.10
+matplotlib>=3.7
+Pillow>=9.0
+open-clip-torch>=3.0
+streamlit>=1.28
+numpy>=1.24
+/

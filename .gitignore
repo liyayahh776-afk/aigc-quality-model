@@ -1,0 +1,28 @@
+# Python 虚拟环境
+venv/
+.venv/
+env/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# 大文件 / 临时文件（按需添加）
+*.mp4
+*.avi
+*.pt
+*.pth
+*.ckpt
+
+# 环境变量（如有 API Key）
+.env
