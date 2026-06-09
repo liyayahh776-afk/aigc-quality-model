@@ -8,7 +8,7 @@ AIGC质量评估 —— 中青杯2026 B题 数学建模解决方案
   问题2：8张图片批量评估 + 敏感性分析 + 跨模型对比
   问题3：视频时序质量模型（光流/一致性/闪烁/失稳判定）
 """
-#修改
+#修改这是第三次
 import streamlit as st
 import numpy as np
 import cv2
